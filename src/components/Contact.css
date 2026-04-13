@@ -1,0 +1,23 @@
+.contact {
+  padding: 100px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.contact-buttons {
+  margin-top: 20px;
+}
+
+.contact-buttons a {
+  margin: 0 10px;
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  background: #667eea;
+  color: white;
+  transition: 0.3s;
+}
+
+.contact-buttons a:hover {
+  background: #5a67d8;
+}
